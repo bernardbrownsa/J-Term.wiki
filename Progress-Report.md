@@ -1,0 +1,2 @@
+Progress for Week 2:
+This week I used my login method created during week 1 to gain access to all of my accounts from a new Chrome browser session and then scrape the data. I then used strings to store the individual vales. The strings needed to be cleaned because they contained a lot of extra information regarding the specific tag. I build a tool to remove any unnecessary keystrokes from the strings. These strings are then stored into dictionaries and returned by the functions.
