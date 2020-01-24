@@ -18,7 +18,7 @@ This function connects to my SQL database and returns all the current data from 
 
 ## InsertDatabase Function:
 This function connects to the database and 4 input parameters for Instagram, Facebook, Amazon and MailChimp. It first cleans the data and then inserts it. <br>
-The sales values have been distorted for privacy reasons.
+The sale values have been distorted for privacy reasons.
 ![](https://pbs.twimg.com/media/EPDrweUWAAE5caO?format=png&name=small)
 
 ## DisplayGraphs Function:
