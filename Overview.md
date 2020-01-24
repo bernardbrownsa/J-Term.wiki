@@ -1,5 +1,6 @@
 
 # Amazon Seller Dashboard & Data
+Listed below are all of the functions that are currently implemented and working.
 
 ## Instagram Function:
 This function is used to gather the **Follower Count, Following Count and Post Count**<br>
